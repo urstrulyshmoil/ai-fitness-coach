@@ -78,12 +78,5 @@ npm run dev
 
 The app will be available at http://localhost:5173.
 
-🔐 API Configuration & Security
 
-This project uses a .env file to securely manage the Google Gemini API key on the client side for development. The src/App.jsx file reads this key using import.meta.env.VITE_GEMINI_API_KEY.
 
-The included .gitignore file is pre-configured to ignore all .env files, ensuring you do not accidentally commit your secret keys to GitHub.
-
-⚠️ Important Note on Billing
-
-The AI image generation feature (using Imagen 3) requires a Google Cloud project with billing enabled. The core plan generation (Gemini 2.5) and voice (Gemini TTS) features will work on the free tier, but image generation will fail with a 400 error until a billed account is linked to your API key's project.
